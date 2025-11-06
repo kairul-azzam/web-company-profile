@@ -21,3 +21,15 @@
     transform: scale(1.05);
     box-shadow: black 0px 4px 15px;
 }
+.navbar.scrolling-active{
+    background-color: #0d6dfdb0;
+}
+.navbar{
+    transition: 0.8s;
+}
+ul li{
+    list-style-type: none;
+}
+ul li i{
+    color: green;
+}

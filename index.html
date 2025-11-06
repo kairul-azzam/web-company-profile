@@ -29,16 +29,16 @@
           <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link mx-1 text-white" href="#">About</a>
+          <a class="nav-link mx-1 text-white" href="#About">About</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link mx-1 text-white" href="#">Project</a>
+          <a class="nav-link mx-1 text-white" href="#project">Project</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link mx-1 text-white" href="#">Service</a>
+          <a class="nav-link mx-1 text-white" href="#layanan">Service</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link mx-1 text-white" href="#">FAQ</a>
+          <a class="nav-link mx-1 text-white" href="#faq">FAQ</a>
         </li>
       </ul>
       <div>
@@ -64,7 +64,8 @@
  </div>
    
 <!-- About -->
- <div class="container-fluid">
+ <div class="About" id="About">
+  <div class="container-fluid">
   <div class="row row-cols-lg-2 row-cols-1">
     <div class="col bg-dark bg-gradient py-5 text-white text-center">
       <h2>200+</h2>
@@ -78,23 +79,25 @@
     </div>
   </div>
  </div>
+ </div>
+ 
 
 <!-- project -->
- <div class="project">
-  <div class="container">
+ <div class="project" id="project">
+    <div class="container">
     <div class="row">
       <div class="col">
         <h2 class="fw-bold my-5">Detail project <br> Pemuda hebat kami</h2>
       </div>
       <hr>
     </div>
-    <div class="row row-cols-lg-3 row-cols-1">
-      <div class="col">
+    <div class="row row-cols-lg-3 row-cols-1 my-4">
+      <div class="col mb-5">
         <a href="assets/img/projects/projects-1.jpg" target="_blank"><img src="assets/img/projects/projects-1.jpg" alt="" class="w-100"></a>
         <h2 class="fw-semibold">House</h2>
         <p>Tempat hunian modern dengan desain minimalis dan elegan. Dibangun dengan material berkualitas untuk menciptakan kenyamanan dan keamanan bagi keluarga Anda.</p>
       </div>
-      <div class="col">
+      <div class="col ">
         <a href="assets/img/projects/projects-2.jpg" target="_blank"><img src="assets/img/projects/projects-2.jpg" alt="" class="w-100"></a>
         <h2 class="fw-semibold">Restaurant</h2>
         <p>Ruang makan bergaya kontemporer dengan suasana hangat dan nyaman. Cocok untuk bersantai sambil menikmati hidangan lezat bersama keluarga dan teman.</p>
@@ -117,6 +120,184 @@
 
   </div>
  </div>
+ </div>
+
+ <!-- layanan -->
+  <div class="layanan" id="layanan">
+    <div class="container">
+       <div class="row">
+      <div class="col">
+        <h2 class="fw-bold my-5">Layanan <br> yang dapat diberikan</h2>
+        <hr>
+      </div>
+      </div>
+      <div class="row d-flex row-cols-lg-2 row-cols-1">
+        <div class="col d-flex">
+          <img src="assets/img/services/services-1.jpg" alt="" class="w-50 me-1">
+          <img src="assets/img/services/services-2.jpg" alt="" class="w-50 me-1">
+        </div>
+        <div class="col align-items-center d-flex justify-content-center">
+          <ul>
+            <li class="my-4"><h5><i class="fa-regular fa-circle-check"></i>&nbsp;&nbsp;Bekerja sama dengan designer hebat</li></h5>
+            <li class="my-4"><h5><i class="fa-regular fa-circle-check"></i>&nbsp;&nbsp;Alat dan sdm yang berkualitas serta berpengalaman</li></h5>
+            <li class="my-4"><h5><i class="fa-regular fa-circle-check"></i>&nbsp;&nbsp;Tersedia produk-produk interior</li></h5>
+            <li class="my-4"><h5><i class="fa-regular fa-circle-check"></i>&nbsp;&nbsp;90% dapat mengerjakan project sesuai target</li></h5>
+            <li class="my-4"><h5><i class="fa-regular fa-circle-check"></i>&nbsp;&nbsp;Harga yang terjangkau</li></h5>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="faq mb-5" id="faq">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <h2 class="fw-bold my-5">Pertanyaan <br>yang sering ditanyakan</h2>
+        <hr>
+      </div>
+    </div>
+    <div class="row row-cols-lg-2 row-cols-1">
+      <div class="col my-3">
+        <div class="accordion" id="accordionExample">
+           <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-warning-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Bagaimana cara daaftarnya?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Untuk mendaftar, kamu hanya perlu mengisi formulir pendaftaran di halaman utama kami. Setelah itu, tim kami akan menghubungi kamu untuk proses verifikasi dan langkah selanjutnya. Pastikan data yang kamu masukkan benar agar proses berjalan lancar.
+      </div>
+    </div>
+        </div>
+      </div>
+    </div>
+    <div class="col my-3">
+      <div class="accordion" id="accordionExample">
+         <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-warning-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
+        Apakah ada forum diskusi?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Ya, kami menyediakan forum diskusi khusus bagi anggota untuk saling berbagi pengalaman, ide, dan informasi. Kamu bisa mengakses forum setelah akunmu terverifikasi dan login ke dalam sistem.
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+  <div class="col my-3">
+    <div class="accordion" id="accordionExample">
+       <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-warning-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+        Berapa DP nya?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Besaran uang muka (DP) bervariasi tergantung pada jenis produk dan paket yang kamu pilih. Umumnya, DP dimulai dari 10% dari total harga. Untuk detail lebih lanjut, silakan hubungi tim penjualan kami.
+      </div>
+    </div>
+  </div>
+    </div>
+  </div>
+  <div class="col my-3">
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-warning-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
+        Apakah produk produk interirornya mahal
+      </button>
+    </h2>
+    <div id="collapseFour" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Kami menawarkan berbagai pilihan produk interior dengan rentang harga yang fleksibel, mulai dari yang ekonomis hingga premium. Semua produk kami menggunakan bahan berkualitas dan dikerjakan oleh tenaga profesional, sehingga tetap terjangkau dengan hasil maksimal.
+      </div>
+    </div>
+  </div>
+  </div>
+  </div>
+  <div class="col my-3">
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-warning-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
+        Apakah sudah terverifikasi?
+      </button>
+    </h2>
+    <div id="collapseFive" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Setiap penjual dan mitra yang tergabung di platform kami telah melalui proses verifikasi identitas dan legalitas usaha. Dengan begitu, kamu bisa bertransaksi dengan aman dan nyaman tanpa khawatir adanya penipuan.
+      </div>
+    </div>
+  </div></div>
+  </div>
+  <div class="col my-3">
+    <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-warning-subtle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="true" aria-controls="collapseSix">
+        Apakah dapat menawar harga?
+      </button>
+    </h2>
+    <div id="collapseSix" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Tentu saja! Kamu bisa mengajukan penawaran harga langsung kepada penjual melalui fitur chat. Jika penjual setuju, harga akan disesuaikan sebelum transaksi dilanjutkan.
+      </div>
+    </div>
+  </div></div>
+  </div>
+</div>
+</div>
+</div>
+
+<div class="footer bg-black bg-gradient">
+  <div class="container">
+    <div class="row">
+      <div class="col my-5">
+        <h3 class="text-white fw-bold">Ngoding</h3>
+        <p class="text-white-50">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam optio blanditiis deleniti accusantium sapiente atque cum quam corrupti numquam cumque aut nobis eum, vero esse obcaecati rem dignissimos molestias. Atque, quae deserunt eligendi dicta blanditiis corporis eum.</p>
+      </div>
+      <div class="col my-5">
+        <h3 class="text-white fw-bold">Menu</h3>
+         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white-50" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-1 text-white-50" href="#About">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-1 text-white-50" href="#project">Project</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-1 text-white-50" href="#layanan">Service</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-1 text-white-50" href="#faq">FAQ</a>
+        </li>
+      </ul>
+      </div>
+      <div class="col my-5">
+         <h3 class="text-white fw-bold">Contact</h3>
+         <p class="text-white-50">kairultmvn@gmail.com</p>
+         <p class="text-white-50">+62 895-3834-20955</p>
+
+      </div>
+      <h3 class="fs-5 text-center text-secondary">© Copyright 2025 by muhammad khairul azzam, ALL Right reserverd</h3>
+    </div>
+  </div>
+</div>
+
+
+
+
 
   </body>
    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
